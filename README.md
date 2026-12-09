@@ -13,6 +13,9 @@ of Columbia, 12 cities with their own rules and the federal level, every officia
 - Minimum wage: state and city rates for 2026 and the 2027 rates already announced.
 - City rules: local payroll taxes and charges (e.g. NYC MCTMT, Denver OPT, Jersey City payroll tax, Portland TriMet).
 
+Use it to look up the minimum wage by state or city, the SUTA wage base and new-employer rate of every state, the
+FICA and FUTA parameters, or to model what an employee costs in each state.
+
 **832 values, 64 jurisdictions. Every value has its official source URL, the publishing agency, the effective date and
 the date it was last verified.**
 
@@ -21,7 +24,10 @@ Interactive version, calculator and methodology: **[Hiring Cost Atlas by LeadCha
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23587547.svg)](https://doi.org/10.5281/zenodo.23587547)
 
-Also on [Kaggle](https://www.kaggle.com/datasets/leadchangegroup/us-employer-cost-2026-2027-hiring-cost-atlas) and [Zenodo](https://doi.org/10.5281/zenodo.23587547).
+Also on [Kaggle](https://www.kaggle.com/datasets/leadchangegroup/us-employer-cost-2026-2027-hiring-cost-atlas),
+[Hugging Face](https://huggingface.co/datasets/leadchangegroup/us-employer-cost-2026-2027) and
+[Zenodo](https://doi.org/10.5281/zenodo.23587547). API specs (OpenAPI 3.1), Postman collections and the 2027 payroll
+calendar: [us-payroll-compliance-data](https://github.com/onyx-digital-holdings/us-payroll-compliance-data).
 
 Years covered: 2024–2027 · version 2026.11.30
 
@@ -45,10 +51,24 @@ Years covered: 2024–2027 · version 2026.11.30
 | `value` | The number |
 | `unit` | `percent`, `usd`, `usd_per_100_payroll`, `usd_per_hour`, `usd_per_month`, `hours`, `employees` |
 | `effective` | Date the value applies from (or the survey or study edition) |
-| `carried_from_2026` | `1` when the 2027 value is not published yet and the 2026 value is shown |
+| `carried_from_prior_year` | `1` when the 2027 value is not announced yet and the 2026 value is in `value_2026_in_effect` |
+| `carried_from_2026` | Same as `carried_from_prior_year`, under the column's earlier name |
 | `source_url` | Official page the value comes from |
 | `publisher` | Agency that publishes it |
 | `verified_at` | Day the value was last checked against its source |
+| `state_fips` | Two-digit FIPS code of the state, as text (`00` = United States) |
+| `status_2027` | On 2027 rows: `announced`, `set_by_law` or `not_announced` (value left empty, never estimated) |
+| `value_2026_in_effect` | On a `not_announced` 2027 row: the 2026 value in force |
+
+## Load it
+
+```python
+import pandas as pd
+
+df = pd.read_csv("us-employer-cost-2026-2027.csv", dtype={"state_fips": str})
+mw = df[(df.measure == "minimum_wage") & (df.year == 2027)].dropna(subset=["value"])
+print(mw.nlargest(5, "value")[["jurisdiction", "value", "effective", "source_url"]])
+```
 
 ## Updates
 
@@ -56,6 +76,16 @@ Values are re-checked against their official sources on a schedule and the live 
 changes a figure (2027 rates are added as states announce them). The most current data is always at
 https://leadchangegroup.com/research/hiring-cost-atlas/data.csv and through the free read-only API at
 https://leadchangegroup.com/api/hiring-cost-atlas/v1/states/.
+
+## Need it in production?
+
+- [Compliance Data API](https://leadchangegroup.com/data/api/): minimum wages (incl. tipped cash wages), payroll tax
+  parameters, paid leave, the payroll calendar and rule changes, with `as_of` dates, filters, ETags and a daily change
+  webhook. Free sandbox key.
+- [2027 State & Local Payroll Tax Rates File](https://leadchangegroup.com/2027-payroll-rates-file/): the values that
+  change on Jan. 1, 2027, as Excel + CSV with source and check dates per row.
+- [Compliance Alerts](https://leadchangegroup.com/employer-law-alerts/): an email when a minimum wage or payroll tax
+  rule changes where you have staff.
 
 ## License and citation
 
