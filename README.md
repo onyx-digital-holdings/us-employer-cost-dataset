@@ -77,15 +77,21 @@ changes a figure (2027 rates are added as states announce them). The most curren
 https://leadchangegroup.com/research/hiring-cost-atlas/data.csv and through the free read-only API at
 https://leadchangegroup.com/api/hiring-cost-atlas/v1/states/.
 
-## Need it in production?
+## Need it in your product or updated automatically?
 
-- [Compliance Data API](https://leadchangegroup.com/data/api/): minimum wages (incl. tipped cash wages), payroll tax
-  parameters, paid leave, the payroll calendar and rule changes, with `as_of` dates, filters, ETags and a daily change
-  webhook. Free sandbox key.
-- [2027 State & Local Payroll Tax Rates File](https://leadchangegroup.com/2027-payroll-rates-file/): the values that
-  change on Jan. 1, 2027, as Excel + CSV with source and check dates per row.
-- [Compliance Alerts](https://leadchangegroup.com/employer-law-alerts/): an email when a minimum wage or payroll tax
-  rule changes where you have staff.
+The data in this dataset stays free under CC BY 4.0 (commercial use included, with credit). If you need the same
+sourced values inside your software or kept current for you, LeadChange Group sells them separately:
+
+- **[Data API](https://leadchangegroup.com/data/api/?utm_source=github&utm_medium=dataset&utm_campaign=open-data&utm_content=us-employer-cost-dataset)**: minimum wages (state and city), payroll tax parameters, paid-leave rates, the payroll
+  calendar and rule changes, as JSON with `source_url` and `verified_at`. Free sandbox · Builder $49/month ·
+  Pro $199/month (adds change webhooks).
+- **[2027 State & Local Payroll Tax Rates File](https://leadchangegroup.com/2027-payroll-rates-file/?utm_source=github&utm_medium=dataset&utm_campaign=open-data&utm_content=us-employer-cost-dataset)**: for accounting firms and employers, the state and
+  local payroll values that change on Jan. 1, 2027, in Excel and CSV with the source and check date on every row.
+  $149 (employer) or $490 (accounting firm), one-time.
+- **[Compliance Alerts](https://leadchangegroup.com/employer-law-alerts/?utm_source=github&utm_medium=dataset&utm_campaign=open-data&utm_content=us-employer-cost-dataset)**: an email when a minimum wage or payroll tax rule changes where you have
+  staff, from $29/month.
+- **Commercial licensing**: [API license and terms](https://leadchangegroup.com/data/api/license/?utm_source=github&utm_medium=dataset&utm_campaign=open-data&utm_content=us-employer-cost-dataset); for production use or redistribution agreements,
+  write to hello@leadchangegroup.com.
 
 ## License and citation
 
