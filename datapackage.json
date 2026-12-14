@@ -2,7 +2,7 @@
  "name": "us-employer-cost-2026-2027",
  "title": "US Employer Cost Dataset 2026-2027 (Hiring Cost Atlas)",
  "homepage": "https://leadchangegroup.com/research/hiring-cost-atlas/",
- "version": "2026.11.30",
+ "version": "2026.12.13",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -58,7 +58,7 @@
      },
      {
       "name": "unit",
-      "description": "percent, usd, usd_per_100_payroll, usd_per_hour, usd_per_month, hours, employees",
+      "description": "percent, percent_of_sui_tax (a percent of the state unemployment tax, not of wages), usd, usd_per_100_payroll, usd_per_hour, usd_per_month, hours, employees",
       "type": "string"
      },
      {
