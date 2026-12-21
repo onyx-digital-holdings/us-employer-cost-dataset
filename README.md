@@ -16,7 +16,7 @@ of Columbia, 12 cities with their own rules and the federal level, every officia
 Use it to look up the minimum wage by state or city, the SUTA wage base and new-employer rate of every state, the
 FICA and FUTA parameters, or to model what an employee costs in each state.
 
-**838 values, 64 jurisdictions. Every value has its official source URL, the publishing agency, the effective date and
+**840 values, 64 jurisdictions. Every value has its official source URL, the publishing agency, the effective date and
 the date it was last verified.**
 
 Interactive version, calculator and methodology: **[Hiring Cost Atlas by LeadChange Group](https://leadchangegroup.com/research/hiring-cost-atlas/)**
@@ -29,7 +29,7 @@ Also on [Kaggle](https://www.kaggle.com/datasets/leadchangegroup/us-employer-cos
 [Zenodo](https://doi.org/10.5281/zenodo.23587547). API specs (OpenAPI 3.1), Postman collections and the 2027 payroll
 calendar: [us-payroll-compliance-data](https://github.com/onyx-digital-holdings/us-payroll-compliance-data).
 
-Years covered: 2024–2027 · version 2026.12.13
+Years covered: 2024–2027 · version 2026.12.15
 
 ## Files
 
