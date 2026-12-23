@@ -17,7 +17,8 @@ Use it to look up the minimum wage by state or city, the SUTA wage base and new-
 FICA and FUTA parameters, or to model what an employee costs in each state.
 
 **840 values, 64 jurisdictions. Every value has its official source URL, the publishing agency, the effective date and
-the date it was last verified.**
+the date it was last verified.** 126 of them are 2027 rows no agency has
+announced yet: their value is empty, never estimated.
 
 Interactive version, calculator and methodology: **[Hiring Cost Atlas by LeadChange Group](https://leadchangegroup.com/research/hiring-cost-atlas/)**
 · Employee cost calculator: https://leadchangegroup.com/tools/employee-cost-calculator/
@@ -87,7 +88,7 @@ sourced values inside your software or kept current for you, LeadChange Group se
   Pro $199/month (adds change webhooks).
 - **[2027 State & Local Payroll Tax Rates File](https://leadchangegroup.com/2027-payroll-rates-file/?utm_source=github&utm_medium=dataset&utm_campaign=open-data&utm_content=us-employer-cost-dataset)**: for accounting firms and employers, the state and
   local payroll values that change on Jan. 1, 2027, in Excel and CSV with the source and check date on every row.
-  $149 (employer) or $490 (accounting firm), one-time.
+  $149 (employer, or a firm with up to 10 clients) or $490 (accounting firm, up to 100), one-time.
 - **[Compliance Alerts](https://leadchangegroup.com/employer-law-alerts/?utm_source=github&utm_medium=dataset&utm_campaign=open-data&utm_content=us-employer-cost-dataset)**: an email when a minimum wage or payroll tax rule changes where you have
   staff, from $29/month.
 - **Commercial licensing**: [API license and terms](https://leadchangegroup.com/data/api/license/?utm_source=github&utm_medium=dataset&utm_campaign=open-data&utm_content=us-employer-cost-dataset); for production use or redistribution agreements,
