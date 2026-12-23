@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.15
+
+Changes since version 2026.11.30. Correction: New Hampshire's 2026 new-employer unemployment insurance rate is 1.7%, not 2.7% (New Hampshire Employment Security subtracts a 1.00% fund balance reduction from the 2.7% base rate). 2027 SUTA taxable wage bases added for Alabama ($8,000), Connecticut ($27,900), District of Columbia ($9,000), Indiana ($9,500), Kansas ($15,700), Kentucky ($12,000), Michigan ($9,000), Montana ($49,600), New York ($18,600) and West Virginia ($9,500). 2027 new-employer rates added for Montana (by industry, 1.0% to 1.8%, plus its 0.18% administrative fund tax) and, where a statute sets them, Florida, Kentucky and Ohio (2.7%). New rows: Massachusetts' construction new-employer rate and Minnesota's three unemployment insurance surcharges. 840 rows.
+
+## 2026.12.08
+
+2027 state unemployment insurance (SUTA) taxable wage bases added for 10 jurisdictions as their agencies published them or a statute sets them: Alabama $8,000, Connecticut $27,900, District of Columbia $9,000, Indiana $9,500, Kansas $15,700, Kentucky $12,000, Michigan $9,000, Montana $49,600, New York $18,600 and West Virginia $9,500. Several state wage-base rows now cite the state agency instead of the U.S. Department of Labor's summary. The 2027 row of Montana's administrative fund surcharge (`sui_surcharge_mt-aft`) is no longer in the file. 831 values (832 before).
+
 ## 2026.11.26
 
 Michigan's 2026 minimum wage ($13.73/hour, unchanged) now cites the Michigan Department of Labor and Economic Opportunity's WHD 9904 rate schedule: the agency's minimum wage page now states only the 2027 rate ($15.00 from January 1, 2027). Michigan's values re-checked on 2026-11-26. Also includes the data checked through 2026-11-25.
