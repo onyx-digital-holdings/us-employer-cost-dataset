@@ -61,6 +61,25 @@ Years covered: 2024–2027 · version 2026.12.15
 | `status_2027` | On 2027 rows: `announced`, `set_by_law` or `not_announced` (value left empty, never estimated) |
 | `value_2026_in_effect` | On a `not_announced` 2027 row: the 2026 value in force |
 
+## Who each rate applies to
+
+Each row holds one general rate, and its `measure` name does not show every condition. These are the main
+ones that change what an employer owes, checked on December 24, 2026:
+
+- **State minimum wage, small employers.** In the [U.S. Department of Labor's table](https://www.dol.gov/agencies/whd/minimum-wage/state) the state rate
+  applies to employers with 2 or more employees in Michigan and Vermont, 4 or more in Arkansas, Illinois and
+  Nebraska, and 6 or more at one location in West Virginia. Montana and Ohio list a lower rate for some businesses
+  under a yearly sales limit.
+- **New York and Oregon.** New York's state row ($16.00 in 2026 and 2027) leaves out New York City, Long Island and
+  Westchester, where [the rate is $17.00](https://dol.ny.gov/minimum-wage-0). Oregon's is the standard rate: the Portland metro area and the
+  non-urban counties have their own.
+- **Saint Paul and Chicago.** Saint Paul's 2027 row ($17.02) is for businesses with 101 or more employees; from January 1
+  to June 30, 2027 the city sets [$16.37 for 6 to 100 employees and $14.25 for 5 or fewer](https://www.stpaul.gov/news/announcing-city-saint-paul-minimum-wage-rates-2027). Chicago's rate is for
+  employers with 4 or more employees.
+- **Minnesota Paid Leave.** The 0.22% row (`mn_paid_leave_employer_rate_1_30_employees`) needs two things: 30 or fewer
+  employees, and an average wage at or below 150% of the state average
+  ([Minn. Stat. § 268B.14](https://www.revisor.mn.gov/statutes/cite/268B.14)). If either fails, the employer's minimum share is 0.44%.
+
 ## Load it
 
 ```python
