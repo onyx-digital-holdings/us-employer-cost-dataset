@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.24
+
+Changes since version 2026.12.15. Correction: Illinois' 2026 new-employer unemployment insurance rate is 3.35%, not 2.8% (the Illinois Department of Employment Security's entry rate includes the 0.55% Fund Building Rate, which the earlier row left out). 2027 unemployment insurance values added: Minnesota (taxable wage base $46,000, new-employer rates for 51 industries from 1.00% to 8.90%, base tax 0.40%, additional assessment 14%), Alaska (wage base $56,900, new-employer rate 1.0%), Hawaii (wage base $67,200, new-employer rate 1.9%, down from 2.4%), Illinois (3.75%), Connecticut (1.9%), Kansas (1.75%), Idaho (1.0%) and Arizona (2.0%, set by statute). 62 rows for 2027 are still empty because no agency has announced the value (126 before).
+
 ## 2026.12.15
 
 Changes since version 2026.11.30. Correction: New Hampshire's 2026 new-employer unemployment insurance rate is 1.7%, not 2.7% (New Hampshire Employment Security subtracts a 1.00% fund balance reduction from the 2.7% base rate). 2027 SUTA taxable wage bases added for Alabama ($8,000), Connecticut ($27,900), District of Columbia ($9,000), Indiana ($9,500), Kansas ($15,700), Kentucky ($12,000), Michigan ($9,000), Montana ($49,600), New York ($18,600) and West Virginia ($9,500). 2027 new-employer rates added for Montana (by industry, 1.0% to 1.8%, plus its 0.18% administrative fund tax) and, where a statute sets them, Florida, Kentucky and Ohio (2.7%). New rows: Massachusetts' construction new-employer rate and Minnesota's three unemployment insurance surcharges. 840 rows.
